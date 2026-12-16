@@ -4,6 +4,8 @@
 
 This repository contains a scripted interactive demo and pitch deck. It is intended for ideation and demonstrations, not real student assessment.
 
+**Live demo:** [cognify-xi-five.vercel.app](https://cognify-xi-five.vercel.app/)
+
 ## Product thesis
 
 > Don’t detect AI. Assess the human.
