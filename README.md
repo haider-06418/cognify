@@ -58,6 +58,10 @@ The guided assessment is scripted: responses, evidence, and profiles are illustr
 
 Open [`pitch_deck/index.html`](pitch_deck/index.html) in a browser. Use the arrow keys or space to advance, `F` for fullscreen, and `P` to print or save as PDF.
 
+## Deploying on Vercel
+
+Import this repository into Vercel using its Vite defaults. The build command is `npm run build`, and the output directory is `dist`. No environment variables are required for the scripted demo. `vercel.json` routes application URLs to the single-page app so direct links and refreshes work.
+
 ## Architecture
 
 - `src/data.ts` — typed assignment, question plan, and stable demo data.
